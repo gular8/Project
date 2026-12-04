@@ -1,0 +1,5 @@
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.sourcelink.json
