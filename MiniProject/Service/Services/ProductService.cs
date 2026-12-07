@@ -1,7 +1,10 @@
 ﻿
+using Service.Services.IServices;
+
 namespace Service.Services
 {
-    public class ProductService
+    public class ProductService : IProductsService
     {
+
     }
 }

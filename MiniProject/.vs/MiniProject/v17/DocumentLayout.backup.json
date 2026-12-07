@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|solutionrelative:domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E631A0B7-E467-4CA2-B1EE-4C8EC42402A2}|MiniProject\\MiniProject.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\miniproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E631A0B7-E467-4CA2-B1EE-4C8EC42402A2}|MiniProject\\MiniProject.csproj|solutionrelative:miniproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|solutionrelative:service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E631A0B7-E467-4CA2-B1EE-4C8EC42402A2}|MiniProject\\MiniProject.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\miniproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E631A0B7-E467-4CA2-B1EE-4C8EC42402A2}|MiniProject\\MiniProject.csproj|solutionrelative:miniproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\irepositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\irepositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\services\\iservices\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,44 +31,16 @@
       "RelativeMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|solutionrelative:service\\helpers\\enums\\oparation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{E631A0B7-E467-4CA2-B1EE-4C8EC42402A2}|MiniProject\\MiniProject.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\miniproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E631A0B7-E467-4CA2-B1EE-4C8EC42402A2}|MiniProject\\MiniProject.csproj|solutionrelative:miniproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|solutionrelative:service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\domain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|solutionrelative:domain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\domain\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|solutionrelative:domain\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\services\\iservices\\iproductsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|solutionrelative:service\\services\\iservices\\iproductsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\helpers\\exceptions\\categoryhasproductexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\categoryhasproductexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\helpers\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\irepositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\irepositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\helpers\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|solutionrelative:service\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A7810CDC-1CDA-4D0D-AB2C-CF71BFD72958}|Service\\Service.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -69,26 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\irepositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\irepositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|solutionrelative:domain\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\repositories\\irepositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\irepositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\repository\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCAEBE2-F846-488D-9A70-809556916A94}|Repository\\Repository.csproj|solutionrelative:repository\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2F6D87E1-73FC-45C6-8F27-EFD85CA9E052}|Domain\\Domain.csproj|c:\\users\\msi\\onedrive\\desktop\\project\\miniproject\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -107,53 +67,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\MiniProject\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "MiniProject\\Controllers\\CategoryController.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\MiniProject\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "MiniProject\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAAAD8AAABlAAAAAAAAAA==",
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\BaseEntity.cs*",
+              "RelativeToolTip": "Domain\\Models\\BaseEntity.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T17:15:06.916Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\CategoryService.cs",
-              "RelativeDocumentMoniker": "Service\\Services\\CategoryService.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\CategoryService.cs*",
-              "RelativeToolTip": "Service\\Services\\CategoryService.cs*",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAAABEAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T16:11:42.859Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Oparation.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Enums\\Oparation.cs",
-              "RelativeDocumentMoniker": "Service\\Helpers\\Enums\\Oparation.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Enums\\Oparation.cs*",
-              "RelativeToolTip": "Service\\Helpers\\Enums\\Oparation.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T15:56:44.472Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ICategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\IServices\\ICategoryService.cs",
-              "RelativeDocumentMoniker": "Service\\Services\\IServices\\ICategoryService.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\IServices\\ICategoryService.cs*",
-              "RelativeToolTip": "Service\\Services\\IServices\\ICategoryService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T16:08:34.259Z",
+              "WhenOpened": "2026-12-07T19:26:40.982Z",
               "EditorCaption": ""
             },
             {
@@ -162,64 +83,90 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IProductsService.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\IServices\\IProductsService.cs",
-              "RelativeDocumentMoniker": "Service\\Services\\IServices\\IProductsService.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\IServices\\IProductsService.cs*",
-              "RelativeToolTip": "Service\\Services\\IServices\\IProductsService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T16:08:22.396Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\Category.cs",
-              "RelativeDocumentMoniker": "Domain\\Models\\Category.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\Category.cs*",
-              "RelativeToolTip": "Domain\\Models\\Category.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T22:53:48.149Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\Product.cs",
-              "RelativeDocumentMoniker": "Domain\\Models\\Product.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\Product.cs",
-              "RelativeToolTip": "Domain\\Models\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\IServices\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\IServices\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\IServices\\ICategoryService.cs",
+              "RelativeToolTip": "Service\\Services\\IServices\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T22:50:26.63Z",
+              "WhenOpened": "2026-12-07T16:08:34.259Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:25:54.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\MiniProject\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "MiniProject\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\MiniProject\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "MiniProject\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAEYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T17:15:06.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Oparation.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Enums\\Oparation.cs",
+              "RelativeDocumentMoniker": "Service\\Helpers\\Enums\\Oparation.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Enums\\Oparation.cs",
+              "RelativeToolTip": "Service\\Helpers\\Enums\\Oparation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:56:44.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\MiniProject\\Program.cs",
               "RelativeDocumentMoniker": "MiniProject\\Program.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\MiniProject\\Program.cs*",
-              "RelativeToolTip": "MiniProject\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\MiniProject\\Program.cs",
+              "RelativeToolTip": "MiniProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T21:33:53.08Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 4,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\IRepositories\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\IRepositories\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\IRepositories\\IBaseRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\IRepositories\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:19:00.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "CategoryRepository.cs",
               "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\CategoryRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\CategoryRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\CategoryRepository.cs*",
-              "RelativeToolTip": "Repository\\Repositories\\CategoryRepository.cs*",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\CategoryRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T15:42:15.828Z",
@@ -227,136 +174,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CategoryHasProductException.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Exceptions\\CategoryHasProductException.cs",
-              "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\CategoryHasProductException.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Exceptions\\CategoryHasProductException.cs*",
-              "RelativeToolTip": "Service\\Helpers\\Exceptions\\CategoryHasProductException.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Service\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T17:00:54.685Z",
+              "WhenOpened": "2026-12-07T16:11:42.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\Product.cs",
+              "RelativeToolTip": "Domain\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:50:26.63Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "ValidationException.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Exceptions\\ValidationException.cs",
-              "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\ValidationException.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Exceptions\\ValidationException.cs*",
-              "RelativeToolTip": "Service\\Helpers\\Exceptions\\ValidationException.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T17:00:23.546Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "NotFoundException.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Exceptions\\NotFoundException.cs",
-              "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\NotFoundException.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Helpers\\Exceptions\\NotFoundException.cs*",
-              "RelativeToolTip": "Service\\Helpers\\Exceptions\\NotFoundException.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T15:54:44.681Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "IBaseRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\IRepositories\\IBaseRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\IRepositories\\IBaseRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\IRepositories\\IBaseRepository.cs",
-              "RelativeToolTip": "Repository\\Repositories\\IRepositories\\IBaseRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T23:19:00.333Z",
-              "EditorCaption": ""
+              "Title": "Service.csproj",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Service.csproj",
+              "RelativeDocumentMoniker": "Service\\Service.csproj",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Service.csproj",
+              "RelativeToolTip": "Service\\Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-07T15:52:49.245Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "BaseRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\BaseRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\BaseRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\BaseRepository.cs*",
-              "RelativeToolTip": "Repository\\Repositories\\BaseRepository.cs*",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAABoAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T23:25:54.703Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "Service\\Services\\ProductService.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Services\\ProductService.cs*",
-              "RelativeToolTip": "Service\\Services\\ProductService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T16:11:52.096Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Service",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Service.csproj",
-              "RelativeDocumentMoniker": "Service\\Service.csproj",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Service\\Service.csproj*",
-              "RelativeToolTip": "Service\\Service.csproj*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-07T15:52:49.245Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\ProductRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\ProductRepository.cs*",
-              "RelativeToolTip": "Repository\\Repositories\\ProductRepository.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T15:41:55.58Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Repository\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Repository\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T23:10:38.594Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ICategoryRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\IRepositories\\ICategoryRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\IRepositories\\ICategoryRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\IRepositories\\ICategoryRepository.cs*",
-              "RelativeToolTip": "Repository\\Repositories\\IRepositories\\ICategoryRepository.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T00:21:13.758Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "Repository.csproj",
               "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repository.csproj",
               "RelativeDocumentMoniker": "Repository\\Repository.csproj",
@@ -364,37 +220,11 @@
               "RelativeToolTip": "Repository\\Repository.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-03T21:52:37.912Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-03T21:52:37.912Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "IProductRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\IRepositories\\IProductRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\IRepositories\\IProductRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Repository\\Repositories\\IRepositories\\IProductRepository.cs",
-              "RelativeToolTip": "Repository\\Repositories\\IRepositories\\IProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T00:19:30.797Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "Domain\\Models\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Models\\BaseEntity.cs",
-              "RelativeToolTip": "Domain\\Models\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T22:21:17.807Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 12,
               "Title": "Domain.csproj",
               "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Project\\MiniProject\\Domain\\Domain.csproj",
               "RelativeDocumentMoniker": "Domain\\Domain.csproj",
@@ -402,8 +232,7 @@
               "RelativeToolTip": "Domain\\Domain.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-03T21:51:45.52Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-03T21:51:45.52Z"
             }
           ]
         }

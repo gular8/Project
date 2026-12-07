@@ -36,21 +36,44 @@ namespace Service.Services
 
         public void DeleteCategory(int? categoryId)
         {
-            if (categoryId == null) 
+            if (categoryId == null)
             {
-                throw new ArgumentNullException(nameof(categoryId), "Category ID cannot be null");
+                throw new ArgumentNullException(nameof(categoryId), "Category ID cannot be null.");
             }
+
+            if (categoryId.Value <= 0)
+            {
+                throw new ArgumentOutOfRangeException(nameof(categoryId),"Category ID must be greater than zero.");
+            }
+
             var data = _categoryRepository.GetById(categoryId.Value);
+
             if (data == null)
             {
-                throw new NotFoundException($"Category with {categoryId} not found");
+                throw new NotFoundException($"Category with ID {categoryId} was not found.");
             }
+
+            bool hasProducts = _productRepository.GetAll()
+                .Any(p => p.Category != null && p.Category.Id == data.Id);
+
+            if (hasProducts)
+            {
+                throw new CategoryHasProductException($"Category '{data.Name}' cannot be deleted " + "because it contains products.");
+            }
+
             _categoryRepository.Delete(data);
         }
 
         public List<Category> GetAllCategories()
         {
-            return _categoryRepository.GetAll();
+            var categories = _categoryRepository.GetAll();
+
+            if (categories == null || categories.Count == 0)
+            {
+                throw new EmptyListException("There are no categories available.");
+            }
+
+            return categories;
         }
 
         public Category GetCategoryById(int? categoryId)
@@ -77,12 +100,30 @@ namespace Service.Services
 
         public List<Category> SearchCategoriesByName(string categoryName)
         {
-            throw new NotImplementedException();
+            if (string.IsNullOrWhiteSpace(categoryName))
+            {
+                throw new ValidationException("Search text cannot be empty.");
+            }
+
+            categoryName = categoryName.Trim();
+
+            var categories = GetAllCategories();
+
+            var result = categories.Where(c => c.Name.Contains(categoryName,StringComparison.OrdinalIgnoreCase)).ToList();
+
+            if (result.Count == 0)
+            {
+                throw new NotFoundException($"No categories matching '{categoryName}' were found.");
+            }
+
+            return result;
         }
 
         public List<Category> SortCategoriesByName()
         {
-            throw new NotImplementedException();
+            var categories = GetAllCategories();
+
+            return categories.OrderBy(c => c.Name, StringComparer.OrdinalIgnoreCase).ToList();
         }
 
         public void UpdateCategory(int? categoryId, Category category)
@@ -91,7 +132,7 @@ namespace Service.Services
 
             if (category == null)
             {
-                throw new ArgumentNullException(nameof(category));
+                throw new ArgumentNullException(nameof(category), "Category cannot be null.");
             }
 
             if (string.IsNullOrWhiteSpace(category.Name))
@@ -99,7 +140,17 @@ namespace Service.Services
                 throw new ValidationException("Category name cannot be empty.");
             }
 
-            data.Name = category.Name.Trim();
+            string newName = category.Name.Trim();
+
+            bool isExist = _categoryRepository.GetAll()
+                .Any(c => c.Id != data.Id && string.Equals(c.Name,newName,StringComparison.OrdinalIgnoreCase));
+
+            if (isExist)
+            {
+                throw new AlreadyExsistException($"Category '{newName}' already exists.");
+            }
+
+            data.Name = newName;
         }
     }
 }

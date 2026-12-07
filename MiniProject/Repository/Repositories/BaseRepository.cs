@@ -41,7 +41,22 @@ namespace Repository.Repositories
 
         public void Update(T entity)
         {
-            throw new NotImplementedException();
+            if (entity == null)
+            {
+                throw new ArgumentNullException(nameof(entity));
+            }
+
+            var data = GetById(entity.Id);s
+
+            if (data == null)
+            {
+                throw new InvalidOperationException("Entity was not found.");
+            }
+
+            if (!ReferenceEquals(data, entity))
+            {
+                throw new InvalidOperationException("Update the existing entity instance.");
+            }
         }
     }
 }
