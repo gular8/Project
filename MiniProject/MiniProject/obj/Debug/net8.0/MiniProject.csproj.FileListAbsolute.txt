@@ -13,3 +13,11 @@ C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\obj\Debug\net8.0\r
 C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\obj\Debug\net8.0\MiniProject.pdb
 C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\obj\Debug\net8.0\MiniProject.genruntimeconfig.cache
 C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\obj\Debug\net8.0\ref\MiniProject.dll
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\bin\Debug\net8.0\Domain.dll
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\bin\Debug\net8.0\Repository.dll
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\bin\Debug\net8.0\Service.dll
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\bin\Debug\net8.0\Service.pdb
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\bin\Debug\net8.0\Domain.pdb
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\bin\Debug\net8.0\Repository.pdb
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\obj\Debug\net8.0\MiniProject.csproj.AssemblyReference.cache
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\MiniProject\obj\Debug\net8.0\MiniProj.CA56B470.Up2Date

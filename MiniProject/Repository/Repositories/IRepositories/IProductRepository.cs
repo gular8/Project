@@ -1,8 +1,10 @@
 ﻿
 
+using Domain.Models;
+
 namespace Repository.Repositories.IRepositories
 {
-    public interface IProductRepository
+    public interface IProductRepository : IBaseRepository<Product>
     {
     }
 }

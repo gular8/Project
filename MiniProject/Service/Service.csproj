@@ -7,10 +7,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Helpers\Exceptions\" />
     <Folder Include="Helpers\Extentions\" />
-    <Folder Include="Helpers\Enums\" />
     <Folder Include="Helpers\Constants\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Repository\Repository.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,6 +1,13 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\MiniProject",
+    "\\MiniProject\\Domain\\Models",
+    "\\MiniProject\\Repository",
+    "\\MiniProject\\Repository\\Repositories",
+    "\\MiniProject\\Repository\\Repositories\\IRepositories",
+    "\\MiniProject\\Service"
   ],
+  "SelectedNode": "\\MiniProject\\Repository\\Repositories",
   "PreviewInSolutionExplorer": false
 }

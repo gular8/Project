@@ -3,3 +3,10 @@ C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain
 C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
 C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
 C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\MSI\OneDrive\Desktop\Project\MiniProject\Domain\obj\Debug\net8.0\ref\Domain.dll
