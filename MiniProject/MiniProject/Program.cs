@@ -1,25 +1,32 @@
 ﻿using MiniProject.Controllers;
 using Service.Helpers.Enums;
 using Service.Helpers.Constants;
+using Service.Helpers.Extensions;
 
 CategoryController categoryController = new CategoryController();
 ProductController productController = new ProductController();
 
 while (true)
 {
+    Console.Clear();
+
     GetMenu();
 
-    Console.WriteLine("Please select an option:");
+    "Please select an option:".WriteInput();
 
     if (!int.TryParse(Console.ReadLine(), out int operation))
     {
-        Console.WriteLine(Messages.InvalidMenuInput);
+        Messages.InvalidMenuInput.WriteError();
+
+        "\nPress Enter to return to the main menu...".WriteWarning();
+        Console.ReadLine();
+
         continue;
     }
 
     if (operation == 0)
     {
-        Console.WriteLine("Application closed successfully.");
+        "Application closed successfully.".WriteSuccess();
         break;
     }
 
@@ -86,34 +93,39 @@ while (true)
             break;
 
         default:
-            Console.WriteLine(Messages.InvalidOperation);
+            Messages.InvalidOperation.WriteError();
             break;
     }
+
+    "\nPress Enter to return to the main menu...".WriteWarning();
+    Console.ReadLine();
 }
 
 static void GetMenu()
 {
-    Console.WriteLine("\n========== SHOP APPLICATION ==========");
+    "\n========== SHOP APPLICATION ==========".WriteMenu();
 
-    Console.WriteLine("\n---------- CATEGORY OPERATIONS ----------");
-    Console.WriteLine("1. Create Category");
-    Console.WriteLine("2. Delete Category By ID");
-    Console.WriteLine("3. Get All Categories");
-    Console.WriteLine("4. Update Category");
-    Console.WriteLine("5. Get Category By ID");
-    Console.WriteLine("6. Sort Categories By Name");
-    Console.WriteLine("7. Search Categories By Name");
+    "\n---------- CATEGORY OPERATIONS ----------".WriteMenu();
 
-    Console.WriteLine("\n---------- PRODUCT OPERATIONS ----------");
-    Console.WriteLine("8. Create Product");
-    Console.WriteLine("9. Update Product");
-    Console.WriteLine("10. Delete Product By ID");
-    Console.WriteLine("11. Get Product By ID");
-    Console.WriteLine("12. Search Products By Name");
-    Console.WriteLine("13. Filter Products By Category Name");
-    Console.WriteLine("14. Sort Products By Price");
-    Console.WriteLine("15. Get All Products");
+    "1. Create Category".WriteMenu();
+    "2. Delete Category By ID".WriteMenu();
+    "3. Get All Categories".WriteMenu();
+    "4. Update Category".WriteMenu();
+    "5. Get Category By ID".WriteMenu();
+    "6. Sort Categories By Name".WriteMenu();
+    "7. Search Categories By Name".WriteMenu();
 
-    Console.WriteLine("\n0. Exit");
-    Console.WriteLine("======================================");
+    "\n---------- PRODUCT OPERATIONS ----------".WriteMenu();
+
+    "8. Create Product".WriteMenu();
+    "9. Update Product".WriteMenu();
+    "10. Delete Product By ID".WriteMenu();
+    "11. Get Product By ID".WriteMenu();
+    "12. Search Products By Name".WriteMenu();
+    "13. Filter Products By Category Name".WriteMenu();
+    "14. Sort Products By Price".WriteMenu();
+    "15. Get All Products".WriteMenu();
+
+    "\n0. Exit".WriteWarning();
+    "======================================".WriteMenu();
 }

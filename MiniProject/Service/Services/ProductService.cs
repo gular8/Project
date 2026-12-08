@@ -30,6 +30,15 @@ namespace Service.Services
                 throw new ValidationException(Messages.EmptyProductName);
             }
 
+            string name = product.Name.Trim();
+
+            bool isExist = _productRepository.GetAll().Any(p => string.Equals(p.Name, name, StringComparison.OrdinalIgnoreCase));
+
+            if (isExist)
+            {
+                throw new AlreadyExsistException(string.Format(Messages.ProductAlreadyExists, name));
+            }
+
             if (product.Count < 0)
             {
                 throw new ValidationException(Messages.NegativeProductCount);
@@ -57,7 +66,7 @@ namespace Service.Services
                 throw new NotFoundException(string.Format(Messages.CategoryNotFound, categoryId));
             }
 
-            product.Name = product.Name.Trim();
+            product.Name = name;
             product.Category = category;
 
             _productRepository.Create(product);
@@ -174,6 +183,15 @@ namespace Service.Services
                 throw new ValidationException(Messages.EmptyProductName);
             }
 
+            string newName = product.Name.Trim();
+
+            bool isExist = _productRepository.GetAll().Any(p => p.Id != data.Id && string.Equals(p.Name, newName, StringComparison.OrdinalIgnoreCase));
+
+            if (isExist)
+            {
+                throw new AlreadyExsistException(string.Format(Messages.ProductAlreadyExists, newName));
+            }
+
             if (product.Count < 0)
             {
                 throw new ValidationException(Messages.NegativeProductCount);
@@ -201,7 +219,7 @@ namespace Service.Services
                 throw new NotFoundException(string.Format(Messages.CategoryNotFound, categoryId));
             }
 
-            data.Name = product.Name.Trim();
+            data.Name = newName;
             data.Count = product.Count;
             data.Price = product.Price;
             data.Category = category;

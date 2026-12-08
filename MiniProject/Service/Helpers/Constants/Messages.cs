@@ -66,5 +66,19 @@
         public const string EmptyProductList = "There are no products available.";
 
         public const string ProductSearchNotFound = "No products matching '{0}' were found.";
+
+        //additional validations 
+
+        public const string CategoryNameContainsDigit = "Category name cannot contain digits.";
+
+        public const string ProductAlreadyExists = "Product '{0}' already exists.";
+
+        public const string InvalidConfirmation = "Please enter Y or N.";
+
+        public const string DeleteCancelled = "Delete operation cancelled.";
+
+        public const string NoChangesMade = "No changes were made.";
+
+        public const string CategoryNameUnchanged = "Category already has this name.";
     }
 }

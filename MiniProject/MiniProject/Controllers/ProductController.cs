@@ -1,6 +1,7 @@
 ﻿using Domain.Models;
 using Service.Helpers.Constants;
 using Service.Helpers.Exceptions;
+using Service.Helpers.Extensions;
 using Service.Services;
 using Service.Services.IServices;
 
@@ -25,14 +26,14 @@ namespace MiniProject.Controllers
             {
                 var categories = _categoryService.GetAllCategories();
 
-                Console.WriteLine("Available Categories:");
+                "Available Categories:".WriteInfo();
 
                 foreach (var category in categories)
                 {
-                    Console.WriteLine($"ID: {category.Id}, Name: {category.Name}");
+                    $"ID: {category.Id}, Name: {category.Name}".WriteInfo();
                 }
 
-                Console.WriteLine("Please enter Product name:");
+                "Please enter Product name:".WriteInput();
                 string? name = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(name))
@@ -40,7 +41,7 @@ namespace MiniProject.Controllers
                     throw new ValidationException(Messages.EmptyProductName);
                 }
 
-                Console.WriteLine("Please enter Product count:");
+                "Please enter Product count:".WriteInput();
                 string? countInput = Console.ReadLine();
 
                 if (!int.TryParse(countInput, out int count))
@@ -53,7 +54,7 @@ namespace MiniProject.Controllers
                     throw new ValidationException(Messages.NegativeProductCount);
                 }
 
-                Console.WriteLine("Please enter Product price:");
+                "Please enter Product price:".WriteInput();
                 string? priceInput = Console.ReadLine();
 
                 if (!decimal.TryParse(priceInput, out decimal price))
@@ -66,7 +67,7 @@ namespace MiniProject.Controllers
                     throw new ValidationException(Messages.NegativeProductPrice);
                 }
 
-                Console.WriteLine("Please enter Category ID:");
+                "Please enter Category ID:".WriteInput();
                 string? categoryInput = Console.ReadLine();
 
                 if (!int.TryParse(categoryInput, out int categoryId))
@@ -81,23 +82,23 @@ namespace MiniProject.Controllers
                     Price = price
                 }, categoryId);
 
-                Console.WriteLine("Product created successfully.");
+                "Product created successfully.".WriteSuccess();
             }
             catch (EmptyListException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -105,106 +106,7 @@ namespace MiniProject.Controllers
         {
             try
             {
-                Console.WriteLine("Please enter Product ID to update:");
-                string? input = Console.ReadLine();
-
-                if (!int.TryParse(input, out int id))
-                {
-                    throw new ValidationException(Messages.InvalidProductId);
-                }
-
-                var data = _productService.GetProductById(id);
-
-                Console.WriteLine("Current Product information:");
-                Console.WriteLine($"ID: {data.Id}");
-                Console.WriteLine($"Name: {data.Name}");
-                Console.WriteLine($"Count: {data.Count}");
-                Console.WriteLine($"Price: {data.Price}");
-                Console.WriteLine($"Category: {data.Category.Name}");
-
-                Console.WriteLine("Please enter new Product name:");
-                string? name = Console.ReadLine();
-
-                if (string.IsNullOrWhiteSpace(name))
-                {
-                    throw new ValidationException(Messages.EmptyProductName);
-                }
-
-                Console.WriteLine("Please enter new Product count:");
-                string? countInput = Console.ReadLine();
-
-                if (!int.TryParse(countInput, out int count))
-                {
-                    throw new ValidationException(Messages.InvalidProductCount);
-                }
-
-                if (count < 0)
-                {
-                    throw new ValidationException(Messages.NegativeProductCount);
-                }
-
-                Console.WriteLine("Please enter new Product price:");
-                string? priceInput = Console.ReadLine();
-
-                if (!decimal.TryParse(priceInput, out decimal price))
-                {
-                    throw new ValidationException(Messages.InvalidProductPrice);
-                }
-
-                if (price < 0)
-                {
-                    throw new ValidationException(Messages.NegativeProductPrice);
-                }
-
-                var categories = _categoryService.GetAllCategories();
-
-                Console.WriteLine("Available Categories:");
-
-                foreach (var category in categories)
-                {
-                    Console.WriteLine($"ID: {category.Id}, Name: {category.Name}");
-                }
-
-                Console.WriteLine("Please enter new Category ID:");
-                string? categoryInput = Console.ReadLine();
-
-                if (!int.TryParse(categoryInput, out int categoryId))
-                {
-                    throw new ValidationException(Messages.InvalidCategoryId);
-                }
-
-                _productService.UpdateProduct(id, new Product
-                {
-                    Name = name,
-                    Count = count,
-                    Price = price
-                }, categoryId);
-
-                Console.WriteLine("Product updated successfully.");
-            }
-            catch (NotFoundException ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-            catch (ValidationException ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-            catch (EmptyListException ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-        }
-
-        public void DeleteProductById()
-        {
-            try
-            {
-                Console.WriteLine("Please enter Product ID to delete:");
+                "Please enter Product ID to update:".WriteInput();
                 string? input = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(input))
@@ -217,21 +119,174 @@ namespace MiniProject.Controllers
                     throw new ValidationException(Messages.InvalidProductId);
                 }
 
-                _productService.DeleteProductById(id);
+                var data = _productService.GetProductById(id);
 
-                Console.WriteLine("Product deleted successfully.");
+                "Current Product information:".WriteInfo();
+                $"ID: {data.Id}".WriteInfo();
+                $"Name: {data.Name}".WriteInfo();
+                $"Count: {data.Count}".WriteInfo();
+                $"Price: {data.Price}".WriteInfo();
+                $"Category: {data.Category.Name}".WriteInfo();
+
+                "Please enter new Product name or press Enter to keep the current name:".WriteInput();
+                string? name = Console.ReadLine();
+
+                if (string.IsNullOrWhiteSpace(name))
+                {
+                    name = data.Name;
+                }
+                else
+                {
+                    name = name.Trim();
+                }
+
+                "Please enter new Product count or press Enter to keep the current count:".WriteInput();
+                string? countInput = Console.ReadLine();
+
+                int count = data.Count;
+
+                if (!string.IsNullOrWhiteSpace(countInput))
+                {
+                    if (!int.TryParse(countInput, out count))
+                    {
+                        throw new ValidationException(Messages.InvalidProductCount);
+                    }
+
+                    if (count < 0)
+                    {
+                        throw new ValidationException(Messages.NegativeProductCount);
+                    }
+                }
+
+                "Please enter new Product price or press Enter to keep the current price:".WriteInput();
+                string? priceInput = Console.ReadLine();
+
+                decimal price = data.Price;
+
+                if (!string.IsNullOrWhiteSpace(priceInput))
+                {
+                    if (!decimal.TryParse(priceInput, out price))
+                    {
+                        throw new ValidationException(Messages.InvalidProductPrice);
+                    }
+
+                    if (price < 0)
+                    {
+                        throw new ValidationException(Messages.NegativeProductPrice);
+                    }
+                }
+
+                var categories = _categoryService.GetAllCategories();
+
+                "Available Categories:".WriteInfo();
+
+                foreach (var category in categories)
+                {
+                    $"ID: {category.Id}, Name: {category.Name}".WriteInfo();
+                }
+
+                "Please enter new Category ID or press Enter to keep the current category:".WriteInput();
+                string? categoryInput = Console.ReadLine();
+
+                int categoryId = data.Category.Id;
+
+                if (!string.IsNullOrWhiteSpace(categoryInput))
+                {
+                    if (!int.TryParse(categoryInput, out categoryId))
+                    {
+                        throw new ValidationException(Messages.InvalidCategoryId);
+                    }
+                }
+
+                if (string.Equals(name, data.Name, StringComparison.OrdinalIgnoreCase) && count == data.Count && price == data.Price && categoryId == data.Category.Id)
+                {
+                    Messages.NoChangesMade.WriteWarning();
+                    GetAllProducts();
+                    return;
+                }
+
+                _productService.UpdateProduct(id, new Product
+                {
+                    Name = name,
+                    Count = count,
+                    Price = price
+                }, categoryId);
+
+                "Product updated successfully.".WriteSuccess();
+
+                GetAllProducts();
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
+            }
+            catch (AlreadyExsistException ex)
+            {
+                ex.Message.WriteError();
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
+            }
+            catch (EmptyListException ex)
+            {
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
+            }
+        }
+
+        public void DeleteProductById()
+        {
+            try
+            {
+                "Please enter Product ID to delete:".WriteInput();
+                string? input = Console.ReadLine();
+
+                if (string.IsNullOrWhiteSpace(input))
+                {
+                    throw new ValidationException(Messages.EmptyProductId);
+                }
+
+                if (!int.TryParse(input, out int id))
+                {
+                    throw new ValidationException(Messages.InvalidProductId);
+                }
+
+                var data = _productService.GetProductById(id);
+
+                $"Are you sure you want to delete '{data.Name}'? (Y/N)".WriteWarning();
+
+                string? answer = Console.ReadLine()?.Trim();
+
+                if (string.Equals(answer, "Y", StringComparison.OrdinalIgnoreCase))
+                {
+                    _productService.DeleteProductById(id);
+
+                    "Product deleted successfully.".WriteSuccess();
+                }
+                else if (string.Equals(answer, "N", StringComparison.OrdinalIgnoreCase))
+                {
+                    Messages.DeleteCancelled.WriteWarning();
+                }
+                else
+                {
+                    throw new ValidationException(Messages.InvalidConfirmation);
+                }
+            }
+            catch (NotFoundException ex)
+            {
+                ex.Message.WriteError();
+            }
+            catch (ValidationException ex)
+            {
+                ex.Message.WriteError();
+            }
+            catch (Exception ex)
+            {
+                ex.Message.WriteError();
             }
         }
 
@@ -239,7 +294,7 @@ namespace MiniProject.Controllers
         {
             try
             {
-                Console.WriteLine("Please enter Product ID:");
+                "Please enter Product ID:".WriteInput();
                 string? input = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(input))
@@ -254,24 +309,24 @@ namespace MiniProject.Controllers
 
                 var product = _productService.GetProductById(id);
 
-                Console.WriteLine($"ID: {product.Id}");
-                Console.WriteLine($"Name: {product.Name}");
-                Console.WriteLine($"Count: {product.Count}");
-                Console.WriteLine($"Price: {product.Price}");
-                Console.WriteLine($"Category: {product.Category.Name}");
-                Console.WriteLine($"Created Date: {product.CreatedDate}");
+                $"ID: {product.Id}".WriteInfo();
+                $"Name: {product.Name}".WriteInfo();
+                $"Count: {product.Count}".WriteInfo();
+                $"Price: {product.Price}".WriteInfo();
+                $"Category: {product.Category.Name}".WriteInfo();
+                $"Created Date: {product.CreatedDate}".WriteInfo();
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -279,7 +334,7 @@ namespace MiniProject.Controllers
         {
             try
             {
-                Console.WriteLine("Please enter Product name to search:");
+                "Please enter Product name to search:".WriteInput();
                 string? name = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(name))
@@ -289,28 +344,28 @@ namespace MiniProject.Controllers
 
                 var result = _productService.SearchProductsByName(name);
 
-                Console.WriteLine("Search results:");
+                "Search results:".WriteInfo();
 
                 foreach (var product in result)
                 {
-                    Console.WriteLine($"ID: {product.Id}, Name: {product.Name}, Count: {product.Count}, Price: {product.Price}, Category: {product.Category.Name}, Created Date: {product.CreatedDate}");
+                    $"ID: {product.Id}, Name: {product.Name}, Count: {product.Count}, Price: {product.Price}, Category: {product.Category.Name}, Created Date: {product.CreatedDate}".WriteInfo();
                 }
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (EmptyListException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -318,7 +373,7 @@ namespace MiniProject.Controllers
         {
             try
             {
-                Console.WriteLine("Please enter Category name:");
+                "Please enter Category name:".WriteInput();
                 string? categoryName = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(categoryName))
@@ -328,28 +383,28 @@ namespace MiniProject.Controllers
 
                 var result = _productService.FilterProductsByCategoryName(categoryName);
 
-                Console.WriteLine("Filtered Products:");
+                "Filtered Products:".WriteInfo();
 
                 foreach (var product in result)
                 {
-                    Console.WriteLine($"ID: {product.Id}, Name: {product.Name}, Count: {product.Count}, Price: {product.Price}, Category: {product.Category.Name}, Created Date: {product.CreatedDate}");
+                    $"ID: {product.Id}, Name: {product.Name}, Count: {product.Count}, Price: {product.Price}, Category: {product.Category.Name}, Created Date: {product.CreatedDate}".WriteInfo();
                 }
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (EmptyListException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -359,20 +414,20 @@ namespace MiniProject.Controllers
             {
                 var result = _productService.SortProductsByPrice();
 
-                Console.WriteLine("Products sorted by price (Low to High):");
+                "Products sorted by price (Low to High):".WriteInfo();
 
                 foreach (var product in result)
                 {
-                    Console.WriteLine($"ID: {product.Id}, Name: {product.Name}, Count: {product.Count}, Price: {product.Price}, Category: {product.Category.Name}, Created Date: {product.CreatedDate}");
+                    $"ID: {product.Id}, Name: {product.Name}, Count: {product.Count}, Price: {product.Price}, Category: {product.Category.Name}, Created Date: {product.CreatedDate}".WriteInfo();
                 }
             }
             catch (EmptyListException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -382,20 +437,20 @@ namespace MiniProject.Controllers
             {
                 var result = _productService.GetAllProducts();
 
-                Console.WriteLine("All Products:");
+                "All Products:".WriteInfo();
 
                 foreach (var product in result)
                 {
-                    Console.WriteLine($"ID: {product.Id}, Name: {product.Name}, Count: {product.Count}, Price: {product.Price}, Category: {product.Category.Name}, Created Date: {product.CreatedDate}");
+                    $"ID: {product.Id}, Name: {product.Name}, Count: {product.Count}, Price: {product.Price}, Category: {product.Category.Name}, Created Date: {product.CreatedDate}".WriteInfo();
                 }
             }
             catch (EmptyListException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
     }

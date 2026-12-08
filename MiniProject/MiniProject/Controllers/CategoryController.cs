@@ -1,6 +1,7 @@
 ﻿using Domain.Models;
 using Service.Helpers.Constants;
 using Service.Helpers.Exceptions;
+using Service.Helpers.Extensions;
 using Service.Services;
 using Service.Services.IServices;
 
@@ -20,7 +21,7 @@ namespace MiniProject.Controllers
         {
             try
             {
-                Console.WriteLine("Please enter Category name:");
+                "Please enter Category name:".WriteInput();
                 string? name = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(name))
@@ -30,15 +31,15 @@ namespace MiniProject.Controllers
 
                 _categoryService.CreateCategory(new Category { Name = name });
 
-                Console.WriteLine("Category created successfully.");
+                "Category created successfully.".WriteSuccess();
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -47,65 +48,7 @@ namespace MiniProject.Controllers
         {
             try
             {
-                Console.WriteLine("Please enter Category ID to delete:");
-                string? input = Console.ReadLine();
-
-                if (string.IsNullOrWhiteSpace(input))
-                {
-                    throw new ValidationException(Messages.EmptyCategoryId);
-                }
-
-                if (!int.TryParse(input, out int id))
-                {
-                    throw new ValidationException(Messages.InvalidCategoryId);
-                }
-
-                _categoryService.DeleteCategory(id);
-
-                Console.WriteLine("Category deleted successfully.");
-            }
-            catch (NotFoundException ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-            catch (CategoryHasProductException ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-        }
-
-        // 3. Get All Categories
-        public void GetAllCategories()
-        {
-            try
-            {
-                var result = _categoryService.GetAllCategories();
-
-                foreach (var category in result)
-                {
-                    Console.WriteLine($"ID: {category.Id}, Name: {category.Name}, Created Date: {category.CreatedDate}");
-                }
-            }
-            catch (EmptyListException ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-        }
-
-        // 4. Update Category
-        public void UpdateCategory()
-        {
-            try
-            {
-                Console.WriteLine("Please enter Category ID to update:");
+                "Please enter Category ID to delete:".WriteInput();
                 string? input = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(input))
@@ -120,34 +63,118 @@ namespace MiniProject.Controllers
 
                 var data = _categoryService.GetCategoryById(id);
 
-                Console.WriteLine($"Current Category name: {data.Name}");
-                Console.WriteLine("Please enter new Category name:");
+                $"Are you sure you want to delete '{data.Name}'? (Y/N)".WriteWarning();
+
+                string? answer = Console.ReadLine()?.Trim();
+
+                if (string.Equals(answer, "Y", StringComparison.OrdinalIgnoreCase))
+                {
+                    _categoryService.DeleteCategory(id);
+
+                    "Category deleted successfully.".WriteSuccess();
+                }
+                else if (string.Equals(answer, "N", StringComparison.OrdinalIgnoreCase))
+                {
+                    Messages.DeleteCancelled.WriteWarning();
+                }
+                else
+                {
+                    throw new ValidationException(Messages.InvalidConfirmation);
+                }
+            }
+            catch (NotFoundException ex)
+            {
+                ex.Message.WriteError();
+            }
+            catch (CategoryHasProductException ex)
+            {
+                ex.Message.WriteError();
+            }
+            catch (ValidationException ex)
+            {
+                ex.Message.WriteError();
+            }
+            catch (Exception ex)
+            {
+                ex.Message.WriteError();
+            }
+        }
+
+        // 3. Get All Categories
+        public void GetAllCategories()
+        {
+            try
+            {
+                var result = _categoryService.GetAllCategories();
+
+                foreach (var category in result)
+                {
+                    $"ID: {category.Id}, Name: {category.Name}, Created Date: {category.CreatedDate}".WriteInfo();
+                }
+            }
+            catch (EmptyListException ex)
+            {
+                ex.Message.WriteError();
+            }
+            catch (Exception ex)
+            {
+                ex.Message.WriteError();
+            }
+        }
+
+        // 4. Update Category
+        public void UpdateCategory()
+        {
+            try
+            {
+                "Please enter Category ID to update:".WriteInput();
+                string? input = Console.ReadLine();
+
+                if (string.IsNullOrWhiteSpace(input))
+                {
+                    throw new ValidationException(Messages.EmptyCategoryId);
+                }
+
+                if (!int.TryParse(input, out int id))
+                {
+                    throw new ValidationException(Messages.InvalidCategoryId);
+                }
+
+                var data = _categoryService.GetCategoryById(id);
+
+                $"Current Category name: {data.Name}".WriteInfo();
+                "Please enter new Category name or press Enter to keep the current name:".WriteInput();
+
                 string? name = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(name))
                 {
-                    throw new ValidationException(Messages.EmptyCategoryName);
+                    Messages.NoChangesMade.WriteWarning();
+                    GetAllCategories();
+                    return;
                 }
 
                 _categoryService.UpdateCategory(id, new Category { Name = name });
 
-                Console.WriteLine("Category updated successfully.");
+                "Category updated successfully.".WriteSuccess();
+
+                GetAllCategories();
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (AlreadyExsistException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -156,7 +183,7 @@ namespace MiniProject.Controllers
         {
             try
             {
-                Console.WriteLine("Please enter Category ID:");
+                "Please enter Category ID:".WriteInput();
                 string? input = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(input))
@@ -171,21 +198,21 @@ namespace MiniProject.Controllers
 
                 var category = _categoryService.GetCategoryById(id);
 
-                Console.WriteLine($"ID: {category.Id}");
-                Console.WriteLine($"Name: {category.Name}");
-                Console.WriteLine($"Created Date: {category.CreatedDate}");
+                $"ID: {category.Id}".WriteInfo();
+                $"Name: {category.Name}".WriteInfo();
+                $"Created Date: {category.CreatedDate}".WriteInfo();
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -196,20 +223,20 @@ namespace MiniProject.Controllers
             {
                 var result = _categoryService.SortCategoriesByName();
 
-                Console.WriteLine("Sorted Categories (A-Z):");
+                "Sorted Categories (A-Z):".WriteInfo();
 
                 foreach (var category in result)
                 {
-                    Console.WriteLine($"ID: {category.Id}, Name: {category.Name}, Created Date: {category.CreatedDate}");
+                    $"ID: {category.Id}, Name: {category.Name}, Created Date: {category.CreatedDate}".WriteInfo();
                 }
             }
             catch (EmptyListException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
 
@@ -218,7 +245,7 @@ namespace MiniProject.Controllers
         {
             try
             {
-                Console.WriteLine("Please enter Category name to search:");
+                "Please enter Category name to search:".WriteInput();
                 string? name = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(name))
@@ -228,28 +255,28 @@ namespace MiniProject.Controllers
 
                 var result = _categoryService.SearchCategoriesByName(name);
 
-                Console.WriteLine("Search results:");
+                "Search results:".WriteInfo();
 
                 foreach (var category in result)
                 {
-                    Console.WriteLine($"ID: {category.Id}, Name: {category.Name}, Created Date: {category.CreatedDate}");
+                    $"ID: {category.Id}, Name: {category.Name}, Created Date: {category.CreatedDate}".WriteInfo();
                 }
             }
             catch (ValidationException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (EmptyListException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (NotFoundException ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                ex.Message.WriteError();
             }
         }
     }

@@ -30,7 +30,21 @@ namespace Service.Services
                 throw new ValidationException(Messages.EmptyCategoryName);
             }
 
-            category.Name = category.Name.Trim();
+            string name = category.Name.Trim();
+
+            if (name.Any(char.IsDigit))
+            {
+                throw new ValidationException(Messages.CategoryNameContainsDigit);
+            }
+
+            bool isExist = _categoryRepository.GetAll().Any(c => string.Equals(c.Name, name, StringComparison.OrdinalIgnoreCase));
+
+            if (isExist)
+            {
+                throw new AlreadyExsistException(string.Format(Messages.CategoryAlreadyExists, name));
+            }
+
+            category.Name = name;
 
             _categoryRepository.Create(category);
         }
@@ -142,6 +156,16 @@ namespace Service.Services
 
             string newName = category.Name.Trim();
 
+            if (newName.Any(char.IsDigit))
+            {
+                throw new ValidationException(Messages.CategoryNameContainsDigit);
+            }
+
+            if (string.Equals(data.Name, newName, StringComparison.OrdinalIgnoreCase))
+            {
+                throw new AlreadyExsistException(Messages.CategoryNameUnchanged);
+            }
+
             bool isExist = _categoryRepository.GetAll().Any(c => c.Id != data.Id && string.Equals(c.Name, newName, StringComparison.OrdinalIgnoreCase));
 
             if (isExist)
@@ -150,6 +174,8 @@ namespace Service.Services
             }
 
             data.Name = newName;
+
+            _categoryRepository.Update(data);
         }
     }
 }
