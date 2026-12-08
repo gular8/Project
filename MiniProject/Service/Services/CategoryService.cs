@@ -1,8 +1,7 @@
-﻿
-
-using Domain.Models;
+﻿using Domain.Models;
 using Repository.Repositories;
 using Repository.Repositories.IRepositories;
+using Service.Helpers.Constants;
 using Service.Helpers.Exceptions;
 using Service.Services.IServices;
 
@@ -12,21 +11,23 @@ namespace Service.Services
     {
         private readonly ICategoryRepository _categoryRepository;
         private readonly IProductRepository _productRepository;
+
         public CategoryService()
         {
             _categoryRepository = new CategoryRepository();
             _productRepository = new ProductRepository();
         }
+
         public void CreateCategory(Category category)
         {
             if (category == null)
             {
-                throw new ArgumentNullException(nameof(category));
+                throw new ArgumentNullException(nameof(category), Messages.NullCategory);
             }
 
             if (string.IsNullOrWhiteSpace(category.Name))
             {
-                throw new ValidationException("Category name cannot be empty.");
+                throw new ValidationException(Messages.EmptyCategoryName);
             }
 
             category.Name = category.Name.Trim();
@@ -38,27 +39,26 @@ namespace Service.Services
         {
             if (categoryId == null)
             {
-                throw new ArgumentNullException(nameof(categoryId), "Category ID cannot be null.");
+                throw new ArgumentNullException(nameof(categoryId), Messages.NullCategoryId);
             }
 
             if (categoryId.Value <= 0)
             {
-                throw new ArgumentOutOfRangeException(nameof(categoryId),"Category ID must be greater than zero.");
+                throw new ArgumentOutOfRangeException(nameof(categoryId), Messages.NonPositiveCategoryId);
             }
 
             var data = _categoryRepository.GetById(categoryId.Value);
 
             if (data == null)
             {
-                throw new NotFoundException($"Category with ID {categoryId} was not found.");
+                throw new NotFoundException(string.Format(Messages.CategoryNotFound, categoryId));
             }
 
-            bool hasProducts = _productRepository.GetAll()
-                .Any(p => p.Category != null && p.Category.Id == data.Id);
+            bool hasProducts = _productRepository.GetAll().Any(p => p.Category != null && p.Category.Id == data.Id);
 
             if (hasProducts)
             {
-                throw new CategoryHasProductException($"Category '{data.Name}' cannot be deleted " + "because it contains products.");
+                throw new CategoryHasProductException(string.Format(Messages.CategoryHasProducts, data.Name));
             }
 
             _categoryRepository.Delete(data);
@@ -70,7 +70,7 @@ namespace Service.Services
 
             if (categories == null || categories.Count == 0)
             {
-                throw new EmptyListException("There are no categories available.");
+                throw new EmptyListException(Messages.EmptyCategoryList);
             }
 
             return categories;
@@ -80,19 +80,19 @@ namespace Service.Services
         {
             if (categoryId == null)
             {
-                throw new ArgumentNullException(nameof(categoryId),"Category ID cannot be null.");
+                throw new ArgumentNullException(nameof(categoryId), Messages.NullCategoryId);
             }
 
             if (categoryId.Value <= 0)
             {
-                throw new ValidationException("Category ID must be greater than zero.");
+                throw new ValidationException(Messages.NonPositiveCategoryId);
             }
 
             var data = _categoryRepository.GetById(categoryId.Value);
 
             if (data == null)
             {
-                throw new NotFoundException($"Category with ID {categoryId} was not found.");
+                throw new NotFoundException(string.Format(Messages.CategoryNotFound, categoryId));
             }
 
             return data;
@@ -102,18 +102,18 @@ namespace Service.Services
         {
             if (string.IsNullOrWhiteSpace(categoryName))
             {
-                throw new ValidationException("Search text cannot be empty.");
+                throw new ValidationException(Messages.EmptySearchText);
             }
 
             categoryName = categoryName.Trim();
 
             var categories = GetAllCategories();
 
-            var result = categories.Where(c => c.Name.Contains(categoryName,StringComparison.OrdinalIgnoreCase)).ToList();
+            var result = categories.Where(c => c.Name.Contains(categoryName, StringComparison.OrdinalIgnoreCase)).ToList();
 
             if (result.Count == 0)
             {
-                throw new NotFoundException($"No categories matching '{categoryName}' were found.");
+                throw new NotFoundException(string.Format(Messages.CategorySearchNotFound, categoryName));
             }
 
             return result;
@@ -132,22 +132,21 @@ namespace Service.Services
 
             if (category == null)
             {
-                throw new ArgumentNullException(nameof(category), "Category cannot be null.");
+                throw new ArgumentNullException(nameof(category), Messages.NullCategory);
             }
 
             if (string.IsNullOrWhiteSpace(category.Name))
             {
-                throw new ValidationException("Category name cannot be empty.");
+                throw new ValidationException(Messages.EmptyCategoryName);
             }
 
             string newName = category.Name.Trim();
 
-            bool isExist = _categoryRepository.GetAll()
-                .Any(c => c.Id != data.Id && string.Equals(c.Name,newName,StringComparison.OrdinalIgnoreCase));
+            bool isExist = _categoryRepository.GetAll().Any(c => c.Id != data.Id && string.Equals(c.Name, newName, StringComparison.OrdinalIgnoreCase));
 
             if (isExist)
             {
-                throw new AlreadyExsistException($"Category '{newName}' already exists.");
+                throw new AlreadyExsistException(string.Format(Messages.CategoryAlreadyExists, newName));
             }
 
             data.Name = newName;

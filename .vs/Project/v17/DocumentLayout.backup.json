@@ -67,8 +67,7 @@
               "RelativeToolTip": "MiniProject\\Repository\\Repositories\\IRepositories\\ICategoryRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T15:18:47.578Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T15:18:47.578Z"
             },
             {
               "$type": "Document",
@@ -80,8 +79,7 @@
               "RelativeToolTip": "MiniProject\\Repository\\Repositories\\BaseRepository.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T15:15:48.953Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T15:15:48.953Z"
             },
             {
               "$type": "Document",
@@ -93,8 +91,7 @@
               "RelativeToolTip": "MiniProject\\Domain\\Models\\Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T15:14:33.808Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T15:14:33.808Z"
             },
             {
               "$type": "Document",
@@ -106,8 +103,7 @@
               "RelativeToolTip": "MiniProject\\Domain\\Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T15:14:24.479Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T15:14:24.479Z"
             },
             {
               "$type": "Document",
@@ -119,8 +115,7 @@
               "RelativeToolTip": "MiniProject\\Domain\\Models\\BaseEntity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T14:55:05.403Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T14:55:05.403Z"
             },
             {
               "$type": "Document",
@@ -132,8 +127,7 @@
               "RelativeToolTip": "MiniProject\\MiniProject\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T14:54:55.087Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T14:54:55.087Z"
             }
           ]
         }

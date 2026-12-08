@@ -46,7 +46,7 @@ namespace Repository.Repositories
                 throw new ArgumentNullException(nameof(entity));
             }
 
-            var data = GetById(entity.Id);s
+            var data = GetById(entity.Id);
 
             if (data == null)
             {

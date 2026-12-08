@@ -8,7 +8,6 @@
 
   <ItemGroup>
     <Folder Include="Helpers\Extentions\" />
-    <Folder Include="Helpers\Constants\" />
   </ItemGroup>
 
   <ItemGroup>
